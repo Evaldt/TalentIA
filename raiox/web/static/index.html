@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raio-X 360</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca"><span class="logo" aria-hidden="true">◎</span> Raio-X 360 <small id="projeto"></small></div>
+  <nav role="tablist" aria-label="Seções">
+    <button role="tab" data-aba="analisar" aria-selected="true">Analisar URLs</button>
+    <button role="tab" data-aba="painel">Painel de leads</button>
+    <button role="tab" data-aba="tasks">Tasks e pipeline</button>
+    <button role="tab" data-aba="trabalhos">Execuções <span id="badge-trab" class="badge" hidden></span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- ANALISAR -->
+  <section id="aba-analisar" class="aba">
+    <form id="form-url" class="cartao form-url" autocomplete="off">
+      <h1>Analisar URLs novas</h1>
+      <p class="sub">Cole uma ou várias URLs, uma por linha. Cada uma passa pelo mesmo processo do lote: normalização contra os leads que já existem (repetida vira <b>DUPLICADO</b>), coleta, extração com o Claude, percepção, regras e gravação nas abas <b>lead</b> e <b>urls</b> da planilha, com um id novo.</p>
+      <textarea id="urls" name="urls" rows="4" spellcheck="false" required aria-label="URLs, uma por linha" aria-describedby="n-urls"
+        placeholder="https://www.loja.com.br&#10;outraloja.com.br/produto/123&#10;@perfil_da_loja"></textarea>
+      <div class="linha-acoes">
+        <span id="n-urls" class="sub" aria-live="polite">Nenhuma URL</span>
+        <button type="submit" class="primario" id="btn-analisar">Analisar</button>
+      </div>
+      <div class="opcoes">
+        <label><input type="radio" name="destino" value="planilha" checked> Gravar na planilha</label>
+        <label><input type="radio" name="destino" value="csv"> Só CSV (saida/raiox.csv)</label>
+        <label><input type="checkbox" name="forcar"> Ignorar cache e coletar de novo</label>
+      </div>
+      <div id="avisos-modulos" class="avisos"></div>
+    </form>
+
+    <div id="execucao" class="cartao" hidden>
+      <div class="exec-topo">
+        <h2 id="exec-titulo">Processando…</h2>
+        <span id="exec-tempo" class="sub"></span>
+      </div>
+      <ol id="stepper" class="stepper"></ol>
+      <div id="multi"></div>
+    </div>
+
+    <div id="resultado"></div>
+  </section>
+
+  <!-- PAINEL -->
+  <section id="aba-painel" class="aba" hidden>
+    <div class="painel-topo">
+      <div>
+        <h1>Painel de leads</h1>
+        <p class="sub" id="origem-leads"></p>
+      </div>
+      <div class="acoes">
+        <button id="btn-atualizar">Atualizar</button>
+        <button id="btn-lote" class="primario">Processar lote (aba urls)</button>
+      </div>
+    </div>
+    <div id="kpis" class="kpis"></div>
+    <div class="graficos">
+      <figure class="cartao grafico"><figcaption>Leads por status</figcaption><div id="g-status"></div></figure>
+      <figure class="cartao grafico"><figcaption>Squad sugerido (leads na fila)</figcaption><div id="g-squad"></div></figure>
+      <figure class="cartao grafico"><figcaption>Plataforma detectada</figcaption><div id="g-plataforma"></div></figure>
+    </div>
+    <div class="cartao">
+      <div class="filtros">
+        <input id="busca" type="search" placeholder="Buscar domínio, motivo…" aria-label="Buscar">
+        <select id="filtro-status" aria-label="Filtrar status"><option value="">Todos os status</option></select>
+        <select id="filtro-squad" aria-label="Filtrar squad"><option value="">Todos os squads</option></select>
+        <span id="contagem" class="sub"></span>
+      </div>
+      <div class="tabela-wrap">
+        <table id="tabela-leads" class="tabela">
+          <thead><tr>
+            <th data-ord="id">id</th><th data-ord="dominio">domínio</th><th data-ord="status">status</th>
+            <th data-ord="plataforma">plataforma</th><th data-ord="score_potencial">potencial</th>
+            <th data-ord="cobertura">cobertura</th><th data-ord="nivel_risco_auto">risco</th>
+            <th data-ord="squad_sugerido">squad</th><th>motivo</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASKS -->
+  <section id="aba-tasks" class="aba" hidden>
+    <h1>Tasks e pipeline</h1>
+    <p class="sub">Cada etapa do processamento vem de uma task. A interface usa o módulo da task assim que o arquivo existir; até lá a etapa aparece como pendente e é pulada.</p>
+    <div id="pipeline" class="pipeline cartao"></div>
+    <div id="progresso-tasks" class="cartao"></div>
+    <div id="lista-tasks" class="lista-tasks"></div>
+  </section>
+
+  <!-- TRABALHOS -->
+  <section id="aba-trabalhos" class="aba" hidden>
+    <h1>Execuções</h1>
+    <p class="sub">Análises e lotes iniciados nesta sessão do servidor.</p>
+    <div id="lista-trabalhos"></div>
+    <div id="lote-detalhe"></div>
+  </section>
+</main>
+
+<dialog id="dlg-lead" aria-labelledby="dlg-titulo">
+  <div class="dlg-topo"><h2 id="dlg-titulo">Lead</h2><button class="fechar" aria-label="Fechar" data-fechar>✕</button></div>
+  <div id="dlg-corpo"></div>
+</dialog>
+<dialog id="dlg-prompt">
+  <div class="dlg-topo"><h2 id="dlg-prompt-titulo">Prompt</h2><button class="fechar" aria-label="Fechar" data-fechar>✕</button></div>
+  <pre id="dlg-prompt-corpo" class="prompt"></pre>
+</dialog>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

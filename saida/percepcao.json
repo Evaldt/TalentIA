@@ -1,0 +1,709 @@
+{
+  "gerado_em": "2026-12-05T13:18:52",
+  "retratos": [
+    {
+      "id": 1,
+      "dominio": "terabyteshop.com.br",
+      "fontes_consultadas": "jsonld, widget_site",
+      "n_avaliacoes": 964,
+      "nota_ponderada": 4.89,
+      "confianca": 34.13,
+      "tendencia": "estável (-0.03)",
+      "temas_elogio": "qualidade do produto (26), entrega e prazo (12), preço (11)",
+      "temas_reclamacao": "",
+      "exemplos": "[elogio] 4★ \"Essa placa é realmente mt boa em quesito custo beneficio, porem fiquem atentos pq mt dessas placas você vai precisar atualizar a bios para poder…\" (https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4) | [elogio] 5★ \"Gostei bastante da placa-mãe! Chegou tudo certinho, bem embalada e sem nenhum problema. A construção parece ser de ótima qualidade. Pelo preço,…\" (https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4) | [neutro] 3★ \"Bons vrms, porem pouco suporte para tecnologias mais atuais.\" (https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4)",
+      "sinais_suspeitos": "[ATENCAO] Avaliações com baixa credibilidade: média publicada 5,00 em 396 avaliações: só é possível com mais de 95% de notas 5 (jsonld; ex.: https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box) | [ATENCAO] Avaliações com baixa credibilidade: média publicada 5,00 em 261 avaliações: só é possível com mais de 95% de notas 5 (jsonld; ex.: https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4) | [ATENCAO] Avaliações com baixa credibilidade: média publicada 5,00 em 26 avaliações: só é possível com mais de 95% de notas 5 (jsonld; ex.: https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f)",
+      "limites": "Google e Consumidor.gov.br não consultados (sem fonte pública automatizável nesta versão) · Reclame Aqui bloqueou o acesso automatizado (HTTP 403); sem nova tentativa · classificação de temas sem Claude (ANTHROPIC_API_KEY ausente): temas por palavras-chave e elogio/reclamação pelas estrelas · Reclame Aqui não consultado ou bloqueado: comparação site x RA indisponível",
+      "c11": 5,
+      "c11_evidencia": "C11: nota ponderada 4,89 em 964 avaliações (jsonld, widget_site), tendência estável (-0,03); fonte: https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+      "avaliacoes": [
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 4.7,
+          "agregado": true,
+          "n_agregado": 94
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 5.0,
+          "texto": "Gostei bastante do produto, imagens com qualidade ótima, bom preço vai suprir as minhas necessidades. Recomendo.",
+          "data": "2026-12-02",
+          "autor": "Emerson",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 5.0,
+          "texto": "Monitor muito bom e bonito cores muito bonita, gostei muito",
+          "data": "2026-12-03",
+          "autor": "Rafael",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 5.0,
+          "texto": "ótima qualidade de imagens e tempo de resposta, entrega rápida super recomendo o produto e a loja",
+          "data": "2026-12-03",
+          "autor": "Romulo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 5.0,
+          "texto": "Excelente monitor e ótimo custo benefício.",
+          "data": "2026-12-04",
+          "autor": "Marília",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/41251/monitor-gamer-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-104srgb-hdmidp",
+          "nota": 5.0,
+          "texto": "Monitor excelente, com uma imagem muito nítida e bonita, a taxa de atualização é alta, o que garante um movimento suave e fluido na tela.",
+          "data": "2026-12-05",
+          "autor": "Eduardo",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 5.0,
+          "agregado": true,
+          "n_agregado": 396
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 5.0,
+          "texto": "top demais",
+          "data": "2026-12-04",
+          "autor": "Gutierry",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 5.0,
+          "texto": "Muito bom!!!!",
+          "data": "2026-12-04",
+          "autor": "Eduardo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 5.0,
+          "texto": "Bom de mais",
+          "data": "2026-12-04",
+          "autor": "Rafael",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 5.0,
+          "texto": "Otimo processador ryzen de entrada, suporta perfeitamente uma 5070/9070 ou inferioriores sem problemas.",
+          "data": "2026-12-04",
+          "autor": "Rodrigo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20782/processador-amd-ryzen-5-5500-36ghz-42ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100000457box",
+          "nota": 4.0,
+          "texto": "Estou satisfeito.",
+          "data": "2026-12-04",
+          "autor": "Ricardo",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "agregado": true,
+          "n_agregado": 261
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Montei no meu pc e está bom",
+          "data": "2026-12-04",
+          "autor": "Mateus",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "otimo custo beneficio, sem duvida é uma boa compra quando num bom preço",
+          "data": "2026-12-04",
+          "autor": "Alvaro",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Placa muito boa",
+          "data": "2026-12-05",
+          "autor": "Caio",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Sem defeito até agora.",
+          "data": "2026-12-05",
+          "autor": "Vinicius",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/13983/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Excelente, melhor placa na geração AM4 recomendo o produto e principalmente a loja!",
+          "data": "2026-12-05",
+          "autor": "Daniel",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 4.8,
+          "agregado": true,
+          "n_agregado": 45
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Linda demais",
+          "data": "2026-12-01",
+          "autor": "Jhenifer",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 4.0,
+          "texto": "Essa placa é realmente mt boa em quesito custo beneficio, porem fiquem atentos pq mt dessas placas você vai precisar atualizar a bios para poder reconhecer processadores, como foi meu ryzen 5 5500g",
+          "data": "2026-12-01",
+          "autor": "Kauã",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Showw, veio direitinho",
+          "data": "2026-12-01",
+          "autor": "Guilherme",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Chegou tudo certo, produto já instalado e funcionando perfeitamente, top demais!",
+          "data": "2026-12-03",
+          "autor": "João",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/18646/placa-mae-msi-b550m-a-pro-chipset-b550-amd-am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Gostei bastante da placa-mãe! Chegou tudo certinho, bem embalada e sem nenhum problema. A construção parece ser de ótima qualidade. Pelo preço, achei uma ótima compra! Recomendo!",
+          "data": "2026-12-05",
+          "autor": "Elivelton",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "agregado": true,
+          "n_agregado": 26
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "texto": "muito bom, intel não tem erro, chegou antes do previsto.",
+          "data": "2023-08-22",
+          "autor": "Leonardo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "texto": "Produto top, entrega antes do prazo e em perfeito estado!",
+          "data": "2024-07-29",
+          "autor": "Alan",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "texto": "Sem problemas.",
+          "data": "2024-09-16",
+          "autor": "Olivia",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "texto": "Bom custo x beneficio. Já tenho um processador desses, vale a pena. Comprado também na Terabyte. Hj em dia só compro produtos de informática aqui.",
+          "data": "2025-04-02",
+          "autor": "Bianca",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/20220/processador-intel-core-i3-12100f-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100f",
+          "nota": 5.0,
+          "texto": "Estabilidade e rapidez, bem ágil e econômico para quem quer montar um pc gamer intermediário\\r\\nAtualmente estou usano uma rx 580 com ele e tudo roda perfeitamente entre 30-60fps contando com o fato de que meu monitor é um bem básico\\r\\nAguenta jogos atuais e não deixa a desejar",
+          "data": "2025-05-26",
+          "autor": "Maria",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 4.7,
+          "agregado": true,
+          "n_agregado": 13
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Bom, e chegou rápido",
+          "data": "2025-12-15",
+          "autor": "Eduardo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 3.0,
+          "texto": "Bons vrms, porem pouco suporte para tecnologias mais atuais.",
+          "data": "2026-03-03",
+          "autor": "Jeova",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 4.0,
+          "texto": "Pena que ela só tem apenas o conector de 4 pinos pra alimentação da fonte. mas é uma boa placa de entrada, não pode se esperar muito.",
+          "data": "2026-06-18",
+          "autor": "Marcelo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Top a plaquinha, veio tudo funcionando e completo",
+          "data": "2026-11-14",
+          "autor": "Ekene",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/11732/placa-mae-asrock-b450m-hdv-r40-chipset-b450-amd--am4-matx-ddr4",
+          "nota": 5.0,
+          "texto": "Já tinha uma dessa e comprei uma igual para minha esposa, tudo perfeito, bem embalado e super rápida entrega, além do custo benefício. Vida longa a Terabyte, vocês são feras!",
+          "data": "2026-11-24",
+          "autor": "Gabriel",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "agregado": true,
+          "n_agregado": 5
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "texto": "Estou satisfeito com o upgrade",
+          "data": "2023-11-25",
+          "autor": "Marcio",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "texto": "excelente cpu",
+          "data": "2023-12-23",
+          "autor": "Davi",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "texto": "Entrega dentro do prazo e o produto atendeu as espectativas.",
+          "data": "2024-03-29",
+          "autor": "André",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "texto": "Excelente produto!",
+          "data": "2024-08-16",
+          "autor": "Pedro",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+          "nota": 5.0,
+          "texto": "Pura Potência e Desempenho Ótimo Produto!",
+          "data": "2026-07-30",
+          "autor": "Pedro",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 4.7,
+          "agregado": true,
+          "n_agregado": 45
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 5.0,
+          "texto": "Comprei pra montar meu PC e ficou perfeito, produto excelente.",
+          "data": "2025-12-24",
+          "autor": "Cristina",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 4.5,
+          "texto": "Produto excelente. Produto chegou rápido e bem embalado, estou usando e gostando muito.",
+          "data": "2026-03-27",
+          "autor": "Ana",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 5.0,
+          "texto": "Produto excelente em todos os sentidos, desde a embalagem até o desempenho no dia a dia. Recomendo sem hesitar pra quem está em dúvida.",
+          "data": "2026-04-01",
+          "autor": "Gustavo",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 5.0,
+          "texto": "Estava em dúvida entre esse e outro mais caro, mas esse aqui me surpreendeu positivamente. Qualidade excelente pelo preço que paguei.",
+          "data": "2026-04-18",
+          "autor": "Amanda",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+          "nota": 4.0,
+          "texto": "Vou deixar com 4 estrelas pq ainda não vou poder testar funcionando já q aínda me falta memória mas veio lacrado na caixa original com manual e dentro de outra caixa que quase cabia um gabinete e envolto em plástico bolha grande, o cuidado da Terabyte eh 5 estelas.",
+          "data": "2026-11-20",
+          "autor": "Eder",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 4.9,
+          "agregado": true,
+          "n_agregado": 43
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 4.5,
+          "texto": "Perfeito. Produto silencioso, eficiente e com ótimo acabamento.",
+          "data": "2026-01-02",
+          "autor": "Leticia",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 5.0,
+          "texto": "Silencioso e eficiente. Produto confiável, uso intenso e nenhum problema até agora.",
+          "data": "2026-01-15",
+          "autor": "Cliente TerabyteShop",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 4.5,
+          "texto": "Material de primeira linha, acabamento impecável e desempenho excelente.",
+          "data": "2026-02-26",
+          "autor": "Marcos",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 5.0,
+          "texto": "Produto robusto. Produto silencioso, eficiente e com ótimo acabamento.",
+          "data": "2026-04-03",
+          "autor": "Thiago",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/16578/placa-mae-asus-prime-b550m-k-chipset-b550-amd-am4-matx-ddr4-90mb14v0-m0eay0",
+          "nota": 5.0,
+          "texto": "A placa é muito boa, resistente, tem muitos espaços de upgrade, a entrega também foi perfeita produto bem embalado e entrega rápida...",
+          "data": "2026-12-04",
+          "autor": "Abraão",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 4.9,
+          "agregado": true,
+          "n_agregado": 36
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 5.0,
+          "texto": "É a 1° vez que compro na Tera, me surpreendi com a rapidez da entrega e como o produto veio bem embalado, bem protegido. Sempre escolho a Brasspress com transportadora e nunca falharam comigo! o produto chega em perfeito estado, intacto. Parabéns a Terabyte. Asrock nova e com bios 3.40+ por R$ 978 reais com frete. Tirei a sorte grande!",
+          "data": "2026-02-27",
+          "autor": "André",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 5.0,
+          "texto": "Primeira vez comprando na tera e demorou demais só para enviar o produto, mas chegou tudo certo e essa placa mãe é uma das melhores custo beneficio AM5 que tem no mercado, estou gostando do produto.",
+          "data": "2026-03-19",
+          "autor": "Mauricio",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 5.0,
+          "texto": "Boa placa. É uma placa intermediária, então não pode esperar que ele tenha todas as tecnologias do mercado, ela fornece tudo de necessário para um bom funcionamento, atendeu todos os meus propósitos.",
+          "data": "2026-04-09",
+          "autor": "Bruno",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 5.0,
+          "texto": "Bom custo/benefício.",
+          "data": "2026-08-10",
+          "autor": "Mario",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.terabyteshop.com.br/produto/27285/placa-mae-asrock-b650m-hdvm2-chipset-b650-amd-am5-m-atx-ddr5-90-mxbla0-a0uayz",
+          "nota": 4.0,
+          "texto": "Placa BBB, boa, bonita e barata. Overclock de memória é uma delícia, VRM é gelado com o 7800X3D.\n\nProblemas: BIOS (algumas funções menos importantes do secure boot não funcionaram) e por algum motivo não conseguiu fazer PCIe x16 com uma 9070 XT Pulse, só X8, mas rodava x16 com outras placas. Acabei trocando por causa disso, mas ainda assim, placa super honesta pelo preço, recomendo.",
+          "data": "2026-08-22",
+          "autor": "Gaz",
+          "agregado": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "dominio": "insiderstore.com.br",
+      "fontes_consultadas": "jsonld, reclame_aqui",
+      "n_avaliacoes": 5513,
+      "nota_ponderada": 4.92,
+      "confianca": 275.65,
+      "tendencia": "sem datas suficientes",
+      "temas_elogio": "",
+      "temas_reclamacao": "entrega e prazo (4), atendimento (3), qualidade do produto (2)",
+      "exemplos": "[reclamação] \"Produto não recebido após solicitação de troca e mau atendimento via WhatsApp\" (https://www.reclameaqui.com.br/insider/produto-nao-recebido-apos-solicitacao-de-troca-e-mau-atendimento-via-whatsapp_Jcze7j7YvS3_4jTK/) | [reclamação] \"Atraso na entrega e falta de contato com a empresa após diversas reprogramações.\" (https://www.reclameaqui.com.br/insider/atraso-na-entrega-e-falta-de-contato-com-a-empresa-apos-diversas-reprogramacoes_3mAZTnK-0-xY_CA0/)",
+      "sinais_suspeitos": "",
+      "limites": "11 página(s) lidas sem avaliações individuais em JSON-LD (widgets carregados por JavaScript não são lidos) · Google e Consumidor.gov.br não consultados (sem fonte pública automatizável nesta versão) · classificação de temas sem Claude (ANTHROPIC_API_KEY ausente): temas por palavras-chave e elogio/reclamação pelas estrelas · avaliações sem data: tendência não calculada",
+      "c11": 5,
+      "c11_evidencia": "C11: nota ponderada 4,92 em 5513 avaliações (jsonld), tendência sem datas; fonte: https://www.insiderstore.com.br/products/cueca-performance",
+      "avaliacoes": [
+        {
+          "fonte": "reclame_aqui",
+          "url": "https://www.reclameaqui.com.br/insider/atraso-na-entrega-e-dificuldade-de-contato-com-atendimento-automatizado_v7DkhQ8A3jxFbod0/",
+          "texto": "Atraso na entrega e dificuldade de contato com atendimento automatizado",
+          "agregado": false
+        },
+        {
+          "fonte": "reclame_aqui",
+          "url": "https://www.reclameaqui.com.br/insider/produto-nao-recebido-apos-solicitacao-de-troca-e-mau-atendimento-via-whatsapp_Jcze7j7YvS3_4jTK/",
+          "texto": "Produto não recebido após solicitação de troca e mau atendimento via WhatsApp",
+          "agregado": false
+        },
+        {
+          "fonte": "reclame_aqui",
+          "url": "https://www.reclameaqui.com.br/insider/entrega-nao-realizada_cSaw9Typ2GJakRzi/",
+          "texto": "Entrega não realizada",
+          "agregado": false
+        },
+        {
+          "fonte": "reclame_aqui",
+          "url": "https://www.reclameaqui.com.br/insider/atraso-na-entrega-de-produto-pela-transportadora-insider_Vf2e37pYxKDQA5fN/",
+          "texto": "Atraso na entrega de produto pela transportadora Insider",
+          "agregado": false
+        },
+        {
+          "fonte": "reclame_aqui",
+          "url": "https://www.reclameaqui.com.br/insider/atraso-na-entrega-e-falta-de-contato-com-a-empresa-apos-diversas-reprogramacoes_3mAZTnK-0-xY_CA0/",
+          "texto": "Atraso na entrega e falta de contato com a empresa após diversas reprogramações.",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.insiderstore.com.br/products/cueca-performance",
+          "nota": 4.92,
+          "agregado": true,
+          "n_agregado": 5513
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "dominio": "tokstok.com.br",
+      "fontes_consultadas": "jsonld, widget_site",
+      "n_avaliacoes": 8,
+      "nota_ponderada": "",
+      "confianca": 0.0,
+      "tendencia": "sem datas suficientes",
+      "temas_elogio": "qualidade do produto (4), entrega e prazo (3), site e app (1)",
+      "temas_reclamacao": "",
+      "exemplos": "[elogio] 4★ \"Ja havia comprado o sofa Law na cor preta, gostei, porém resolvi clarear a minha sala e comprei o Law, aveia/nozes vai mais para o cinza. Todos…\" (https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p) | [elogio] 4★ \"Estamos adorando o sofá. O tamanho é ótimo, a espuma do assento é firme, mas as almofadas do encosto são macias/maleáveis. Antes de comprar, não…\" (https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p)",
+      "sinais_suspeitos": "",
+      "limites": "Google e Consumidor.gov.br não consultados (sem fonte pública automatizável nesta versão) · Reclame Aqui: empresa 'tok-stok' não encontrada · classificação de temas sem Claude (ANTHROPIC_API_KEY ausente): temas por palavras-chave e elogio/reclamação pelas estrelas · Reclame Aqui não consultado ou bloqueado: comparação site x RA indisponível",
+      "c11": null,
+      "c11_evidencia": "C11: dados insuficientes: 8 avaliação(ões) com nota, mínimo 20",
+      "avaliacoes": [
+        {
+          "fonte": "jsonld",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 4.7,
+          "agregado": true,
+          "n_agregado": 5
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 4.0,
+          "texto": "Ja havia comprado o sofa Law na cor preta, gostei, porém resolvi clarear a minha sala e comprei o Law, aveia/nozes vai mais para o cinza. Todos gostaram. Entregue na data agendada.",
+          "data": "2025-05-15",
+          "autor": "Monica Av",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 5.0,
+          "texto": "Eu amei,  era do jeitinho que eu queria, só a cor deixou a desejar, pois na foto é bege, e ele é tipo um off white!! Mas, estou feliz com minha aquisição mesmo assim! Espero que ele dure muuuito!!",
+          "data": "2024-12-23",
+          "autor": "Sol Bilac",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 4.0,
+          "texto": "Estamos adorando o sofá. O tamanho é ótimo, a espuma do assento é firme, mas as almofadas do encosto são macias/maleáveis. Antes de comprar, não conseguimos ver pessoalmente em loja, então quando chegou achamos que o tecido é um pouco menos bege do que na foto do site (puxa um pouquinho para cinza). Chegou na data prevista, sem nenhum problema.",
+          "data": "2022-11-26",
+          "autor": "Amanda D",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 5.0,
+          "texto": "Sofá excelente qualidade, um pouco mais cinza do que está na foto, recomendo ver a cor pelo celular, mesmo assim é mais cinza, a densidade é mais firme, não é muito macio, mas é bem moderno, combina com qualquer decoração Recomendo.",
+          "data": "2022-11-03",
+          "autor": "vandadias",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-3-lugares-nozes-oats-aveia-law/p",
+          "nota": 5.0,
+          "texto": "O produto é muito bonito e muito confortável, porém tenho algumas ressalvas: a primeira, é em relação a cor que no anúncio do produto parece um bege claro, no entanto a cor real esta mais para um cinza claro; a segunda, é que veio com um pequeno detalhe no pé (arranhou) e um dos lastros de madeira veio com um detalhe; e a última é em relação a entrega que não foi entregue na data agendada. Eu recomendo muito a compra do produto para os interessados ele tem um design muito elegante e o conforto é muito bom. Ah, a equipe de entrega foi muito educada e me passou algumas orientações sobre o produto.",
+          "data": "2022-12-25",
+          "autor": "John S",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.tokstok.com.br/sofa-cama-2-lugares-mescla-cinza-cope/p",
+          "nota": 4.5,
+          "agregado": true,
+          "n_agregado": 2
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-cama-2-lugares-mescla-cinza-cope/p",
+          "nota": 4.0,
+          "texto": "Harrisson",
+          "data": "2023-05-09",
+          "autor": "Harrisson",
+          "agregado": false
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/sofa-cama-2-lugares-mescla-cinza-cope/p",
+          "nota": 5.0,
+          "texto": "Letícia",
+          "data": "2023-05-09",
+          "autor": "Letícia",
+          "agregado": false
+        },
+        {
+          "fonte": "jsonld",
+          "url": "https://www.tokstok.com.br/wood-cadeira-faia-konkret-sked/p",
+          "nota": 4.0,
+          "agregado": true,
+          "n_agregado": 1
+        },
+        {
+          "fonte": "widget_site",
+          "url": "https://www.tokstok.com.br/wood-cadeira-faia-konkret-sked/p",
+          "nota": 4.0,
+          "texto": "Ótimo produto, recomendo",
+          "data": "2023-02-27",
+          "autor": "Emerson",
+          "agregado": false
+        }
+      ]
+    }
+  ]
+}

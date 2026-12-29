@@ -1,0 +1,12 @@
+httpx
+beautifulsoup4
+openpyxl
+lxml
+tldextract
+anthropic
+pydantic>=2
+gspread
+google-auth
+python-dotenv
+rich
+pytest
